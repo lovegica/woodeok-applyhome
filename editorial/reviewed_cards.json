@@ -165,5 +165,39 @@
     "resultLabel": "11.27 발표 · 11.28 계약",
     "caution": "17:30 마감 · 84N 발코니 확장 필수 1,300만원",
     "sourceLabel": "청약홈 임의공급 모집공고 2~4쪽"
+  },
+  "2026910304-2026910304": {
+    "name": "더샵 분당하이스트(2차)",
+    "complexUnits": 1149,
+    "noticeUnits": 34,
+    "start": "2026-11-30",
+    "end": "2026-11-30",
+    "noticeDate": "2026-11-23",
+    "reviewedAt": "2026-11-25",
+    "price84MinManwon": 266000,
+    "price84MaxManwon": 298100,
+    "priceNote": "이번 공급 동·호수 기준 · 옵션 별도",
+    "eyebrow": "경기 성남시 분당구 정자동  ·  무순위 2차",
+    "headline": [
+      "분당 1,149세대 대단지",
+      "더샵 분당하이스트"
+    ],
+    "hero": "assets/bundang-highest-official.jpg",
+    "imageCaption": "공식 홈페이지 CG · 실제 모습과 차이가 있을 수 있습니다",
+    "moveIn": "2027.12",
+    "locationLine": "정자역 생활권 · 신분당선 / 수인분당선",
+    "conditions": [
+      "수도권 거주 무주택세대구성원",
+      "청약통장 불필요 · 제한 대상은 공고문 확인"
+    ],
+    "receiptLabel": "11.30(월)",
+    "resultLabel": "12.03 발표 · 12.05 계약",
+    "caution": "리모델링 · 재당첨 제한 10년 · 거주의무 없음",
+    "sourceLabel": "사업주체 무순위 2차 모집공고 1~5쪽",
+    "sourceUrl": "https://xn--ok1btgm3zxqdwrcgyl3jvsze.kr/data/gongo_mu2.pdf",
+    "complexSourceUrl": "https://xn--ok1btgm3zxqdwrcgyl3jvsze.kr/",
+    "heroSourceUrl": "https://xn--ok1btgm3zxqdwrcgyl3jvsze.kr/sub/planning01.jpg",
+    "sourceSha256": "917706351fd0cc368900acf7c6d4c24c7eaf362b5dc4532c462b8b49aeba7de4",
+    "complexEvidence": "2차 공고 3쪽 전체 1,149세대, 일반분양 143세대 중 잔여 34세대"
   }
 }
