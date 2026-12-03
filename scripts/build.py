@@ -123,12 +123,41 @@ def cards(items):
         import cairosvg
         cairosvg.svg2png(bytestring=svg.encode('utf-8'), write_to=str(folder / (item['id'] + '.png')))
 
+def select_with_official_supplements(rows, today):
+    items = {item['id']: item for item in select(rows, today)}
+    # Official ApplyHome PDF, published 2026-12-03. Only fill the gap until
+    # this notice can be rendered from the API; normal end-date filtering applies.
+    if today >= dt.date(2026, 12, 3):
+        notice = {
+            'HOUSE_NM': '서초 롯데캐슬 아트팰리스',
+            'HOUSE_MANAGE_NO': '2026000547',
+            'PBLANC_NO': '2026000547',
+            'HSSPLY_ADRES': '서울특별시 서초구 서초동 1448번지',
+            'RCRIT_PBLANC_DE': '2026-12-03',
+            'PRZWNER_PRESNATN_DE': '2026-12-23',
+            'TOT_SUPLY_HSHLDCO': 146,
+            'SPSPLY_RCEPT_BGNDE': '2026-12-14',
+            'SPSPLY_RCEPT_ENDDE': '2026-12-14',
+            'GNRL_RNK1_CRSPAREA_RCPTDE': '2026-12-15',
+            'GNRL_RNK1_CRSPAREA_ENDDE': '2026-12-15',
+            'GNRL_RNK1_ETC_AREA_RCPTDE': '2026-12-16',
+            'GNRL_RNK1_ETC_AREA_ENDDE': '2026-12-16',
+            'GNRL_RNK2_CRSPAREA_RCPTDE': '2026-12-17',
+            'GNRL_RNK2_CRSPAREA_ENDDE': '2026-12-17',
+            'PBLANC_URL': 'https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?atchmnflSeqNo=2043083&atchmnflSn=2&houseManageNo=2026000547&pblancNo=2026000547',
+        }
+        for item in select([notice], today):
+            item['officialNoticeSupplement'] = True
+            items.setdefault(item['id'], item)
+    return sorted(items.values(), key=lambda item: (item['start'], item['name']))
+
+
 def main():
     key = os.environ.get('APPLYHOME_SERVICE_KEY', '').strip()
     if not key:
         raise RuntimeError('APPLYHOME_SERVICE_KEY 비밀값이 필요합니다.')
     now = dt.datetime.now(KST)
-    items = select(fetch(key), now.date())
+    items = select_with_official_supplements(fetch(key), now.date())
     from enrich import enrich
     enrich(items)
     cards(items)
