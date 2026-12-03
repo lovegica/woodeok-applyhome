@@ -1,7 +1,7 @@
 name: 청약보드 갱신 및 배포
 on:
   schedule:
-    - cron: '0 22 * * *' # UTC → 다음날 한국 07:00; 실행 지연 가능
+    - cron: '17 * * * *' # UTC/KST 매시 17분; 실행 지연 가능
   workflow_dispatch:
   push:
     branches: [main]
