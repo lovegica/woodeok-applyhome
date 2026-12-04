@@ -199,5 +199,75 @@
     "heroSourceUrl": "https://xn--ok1btgm3zxqdwrcgyl3jvsze.kr/sub/planning01.jpg",
     "sourceSha256": "917706351fd0cc368900acf7c6d4c24c7eaf362b5dc4532c462b8b49aeba7de4",
     "complexEvidence": "2차 공고 3쪽 전체 1,149세대, 일반분양 143세대 중 잔여 34세대"
+  },
+  "2026910312-2026910312": {
+    "name": "아크메르 동탄 95",
+    "complexUnits": 812,
+    "noticeUnits": 182,
+    "start": "2026-12-07",
+    "end": "2026-12-07",
+    "noticeDate": "2026-12-02",
+    "reviewedAt": "2026-12-04",
+    "sourceUrl": "https://xn--2q1b89hgtam35a9rngpa.kr/data/gongo95_03.pdf",
+    "sourceSha256": "4e25f8f0e58e5d136c748a89b50132ee0a08b1b6460c62ae9ee838d07eda197d",
+    "complexSourceUrl": "https://xn--2q1b89hgtam35a9rngpa.kr/planning.html",
+    "complexEvidence": "해당 단지 무순위 공식 공고 3쪽 아파트 총 812세대 중 잔여 182세대. 95·99 단지를 합산하지 않음.",
+    "price84MinManwon": 165120,
+    "price84MaxManwon": 171530,
+    "priceNote": "84C·F · 확장·옵션 별도",
+    "eyebrow": "경기 화성시 동탄구 반송동  ·  무순위(사후)",
+    "headline": [
+      "동탄 812세대",
+      "아크메르 동탄 95"
+    ],
+    "hero": "assets/acmer-official.jpg",
+    "heroSourceUrl": "https://xn--2q1b89hgtam35a9rngpa.kr/sub/planning01.jpg",
+    "imageCaption": "95·99 전체 공식 CG · 실제와 다를 수 있습니다",
+    "moveIn": "2032.01",
+    "locationLine": "동탄1신도시 · 반송동 95번지",
+    "conditions": [
+      "수도권 거주 무주택세대구성원",
+      "청약통장 불필요 · 1인 95·99 중 1건만 신청"
+    ],
+    "receiptLabel": "12.07(월)",
+    "resultLabel": "12.10 발표 · 12.12 계약",
+    "caution": "17:30 마감 · 재당첨 제한 10년 · 거주의무 없음",
+    "sourceLabel": "사업주체 무순위 모집공고 1~5쪽",
+    "reviewNotes": "가격표 실제 최저~최고 확인. 발코니 확장 84㎡ 2,900만원 별도. 전매제한 최초 당첨자 발표일 2026.11.03.부터 3년(기간 내 등기 시 해제). 기존 당첨·미계약자 및 재당첨 제한 기간인 자와 세대원 등 신청 불가. 두 단지 발표일 같아 1인 중복신청 불가."
+  },
+  "2026910313-2026910313": {
+    "name": "아크메르 동탄 99",
+    "complexUnits": 996,
+    "noticeUnits": 371,
+    "start": "2026-12-07",
+    "end": "2026-12-07",
+    "noticeDate": "2026-12-02",
+    "reviewedAt": "2026-12-04",
+    "sourceUrl": "https://xn--2q1b89hgtam35a9rngpa.kr/data/gongo99_03.pdf",
+    "sourceSha256": "99de71848773c062a993bc67c517e3bdf6aa1f2a1c10c6505c815ae0da8b8af1",
+    "complexSourceUrl": "https://xn--2q1b89hgtam35a9rngpa.kr/planning.html",
+    "complexEvidence": "해당 단지 무순위 공식 공고 3쪽 아파트 총 996세대 중 잔여 371세대. 95·99 단지를 합산하지 않음.",
+    "price84MinManwon": 165320,
+    "price84MaxManwon": 171420,
+    "priceNote": "84A · 확장·옵션 별도",
+    "eyebrow": "경기 화성시 동탄구 반송동  ·  무순위(사후)",
+    "headline": [
+      "동탄 996세대",
+      "아크메르 동탄 99"
+    ],
+    "hero": "assets/acmer-official.jpg",
+    "heroSourceUrl": "https://xn--2q1b89hgtam35a9rngpa.kr/sub/planning01.jpg",
+    "imageCaption": "95·99 전체 공식 CG · 실제와 다를 수 있습니다",
+    "moveIn": "2032.01",
+    "locationLine": "동탄1신도시 · 반송동 99번지",
+    "conditions": [
+      "수도권 거주 무주택세대구성원",
+      "청약통장 불필요 · 1인 95·99 중 1건만 신청"
+    ],
+    "receiptLabel": "12.07(월)",
+    "resultLabel": "12.10 발표 · 12.12 계약",
+    "caution": "17:30 마감 · 재당첨 제한 10년 · 거주의무 없음",
+    "sourceLabel": "사업주체 무순위 모집공고 1~5쪽",
+    "reviewNotes": "가격표 실제 최저~최고 확인. 발코니 확장 84㎡ 2,900만원 별도. 전매제한 최초 당첨자 발표일 2026.11.03.부터 3년(기간 내 등기 시 해제). 기존 당첨·미계약자 및 재당첨 제한 기간인 자와 세대원 등 신청 불가. 두 단지 발표일 같아 1인 중복신청 불가."
   }
 }
